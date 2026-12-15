@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday, RJ.</title>
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--obsidian:#000;--graphite:#0e0e0e;--carbon:#1d1d1f;--steel:#333336;--slate:#6e6e73;--ash:#86868b;--porcelain:#f5f5f7;--blue:#0071e3;--link:#2997ff;--copper:#b64400;--yellow:#ffd500;
+--text:'SF Pro Text','Inter',ui-sans-serif,system-ui,-apple-system,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+--display:'SF Pro Display','Inter',ui-sans-serif,system-ui,-apple-system,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{background:#000;color:var(--porcelain);font:400 17px/1.47 var(--text);letter-spacing:-.374px;-webkit-font-smoothing:antialiased}
+a{color:var(--link);text-decoration:none}
+:focus-visible{outline:1px solid var(--blue);outline-offset:2px}
+.util{height:44px;background:#000;display:flex;align-items:center;justify-content:center;gap:32px;font-size:12px;letter-spacing:-.12px;color:rgba(255,255,255,.8);position:sticky;top:0;z-index:5;border-bottom:1px solid #1d1d1f;backdrop-filter:blur(20px)}
+.util b{font:600 19px var(--display);letter-spacing:.228px;color:var(--porcelain)}
+.util a{color:rgba(255,255,255,.8)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+.hero{min-height:calc(100svh - 44px);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:90px 20px 48px}
+.new{font:600 12px/16px var(--text);letter-spacing:-.12px;color:#ff8a3d}
+h1{font:600 clamp(52px,11vw,96px)/1.04 var(--display);letter-spacing:-.015em;margin:12px 0 20px}
+.sub{font:600 clamp(20px,3.4vw,32px)/1.13 var(--display);letter-spacing:.128px;color:var(--ash)}
+.row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+.pill{font:400 14px/16px var(--text);letter-spacing:-.12px;padding:10px 20px;border-radius:170px;border:0;cursor:pointer;color:#fff;background:var(--blue)}
+.pill.o{background:transparent;color:var(--porcelain);box-shadow:0 0 0 1px var(--slate);border-radius:9999px}
+.cap{display:inline-block;margin-top:40px;padding:8px 16px;border-radius:36px;background:rgba(66,66,69,.72);color:rgba(255,255,255,.8);font-size:12px;letter-spacing:-.12px}
+section{padding:90px 0}
+h2{font:600 clamp(40px,7vw,80px)/1.05 var(--display);letter-spacing:-.012em}
+.lead{color:var(--ash);font:600 clamp(19px,2.6vw,28px)/1.2 var(--display);margin-top:12px;max-width:640px}
+.grid{display:grid;gap:24px;margin-top:48px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.tile{background:#000;border-radius:28px;padding:32px 24px;text-align:center;min-height:240px;display:flex;flex-direction:column;justify-content:center;gap:8px}
+.panel{background:var(--carbon);border-radius:28px;padding:48px 24px}
+.stat{font:600 clamp(44px,6vw,64px)/1 var(--display);letter-spacing:-.84px}
+.tile h3{font:600 28px/1 var(--display);letter-spacing:.196px}
+.tile p{font-size:14px;line-height:1.29;letter-spacing:-.224px;color:var(--ash)}
+.tile .yr{font:600 12px/16px var(--text);color:var(--ash)}
+.tile .n{color:var(--copper);font:600 12px/16px var(--text)}
+.quote{text-align:center;padding:144px 0}
+.quote p.q{font:600 clamp(32px,6vw,56px)/1.14 var(--display);letter-spacing:-.84px;max-width:880px;margin:0 auto}
+.quote small{display:block;margin-top:24px;color:var(--ash);font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px}
+.step{border-top:1px solid var(--steel);padding-top:20px}
+.step b{display:block;font:600 21px/1.2 var(--display);letter-spacing:.231px;margin-bottom:6px}
+.step span{color:var(--ash);font-size:14px;line-height:1.29;letter-spacing:-.224px}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:260px;gap:24px;margin-top:48px}
+figure{position:relative;border-radius:28px;overflow:hidden;background:var(--carbon)}
+figure img{width:100%;height:100%;object-fit:cover;display:block}
+figcaption{position:absolute;left:20px;bottom:16px;font:600 19px/1.2 var(--display);letter-spacing:.228px;text-shadow:0 0 12px rgba(0,0,0,.6)}
+.f1{grid-column:span 2;grid-row:span 2}.f2{grid-column:span 4}.f3{grid-column:span 2}.f4{grid-column:span 2}
+.f1 img{object-position:50% 30%}.f4 img{object-position:50% 35%}
+.msg p{font:600 clamp(24px,4vw,40px)/1.2 var(--display);letter-spacing:-.12px;max-width:760px}
+.msg small{display:block;margin-top:24px;color:var(--ash);font-size:14px}
+footer{padding:32px 20px 48px;text-align:center;color:var(--ash);font-size:12px;letter-spacing:-.12px}
+#cf{position:fixed;inset:0;pointer-events:none;z-index:9}
+@media(max-width:800px){.g3,.steps{grid-template-columns:1fr}.bento{grid-template-columns:1fr 1fr;grid-auto-rows:200px}.f1{grid-column:span 2;grid-row:span 2}.f2{grid-column:span 2}.f3,.f4{grid-column:span 1}.util{gap:20px}section{padding:64px 0}.quote{padding:90px 0}}
+</style>
+</head>
+<body>
+<nav class="util"><b>RJ</b><a href="#lineup">Lineup</a><a href="#story">Story</a><a href="#moments">Moments</a><a href="#note">Note</a></nav>
+
+<header class="hero">
+  <div class="new">Birthday Edition</div>
+  <h1>Happy Birthday,<br>RJ.</h1>
+  <div class="sub">12.15　生日快樂。</div>
+  <div class="row"><button class="pill" id="go">Celebrate</button><a class="pill o" href="#story">Our story</a></div>
+  <div class="cap">1800+ 天的朋友，今天升級到新的一歲</div>
+</header>
+
+<section id="lineup"><div class="wrap">
+  <h2>The lineup.</h2>
+  <p class="lead">一年一代，從手腕到口袋。</p>
+  <div class="panel" style="margin-top:48px"><div class="grid g3" style="margin-top:0">
+    <div class="tile"><span class="yr">2024</span><h3>Apple Watch</h3><p>前年入手。<br>從這裡開始收集。</p></div>
+    <div class="tile"><span class="yr">2025</span><h3>AirPods 4</h3><p>去年入手。<br>聽得更清楚。</p></div>
+    <div class="tile"><span class="n">New</span><span class="yr">2026</span><h3>iPhone 18 Pro</h3><p>今年入手。<br>目前最新一代。</p></div>
+  </div></div>
+  <div class="grid g3">
+    <div class="tile"><div class="stat">1800+</div><p>Days of friendship</p></div>
+    <div class="tile"><div class="stat">3</div><p>Apple devices in 3 years</p></div>
+    <div class="tile"><div class="stat">12/15</div><p>Release date</p></div>
+  </div>
+</div></section>
+
+<section class="quote"><div class="wrap">
+  <p class="q">「我不會說這是錯的，<br>但也不會說這是對的。」</p>
+  <small>RJ 最常講的一句話</small>
+</div></section>
+
+<section id="story"><div class="wrap">
+  <h2>Our story.</h2>
+  <p class="lead">從一間電腦教室開始。</p>
+  <div class="steps">
+    <div class="step"><b>建國國小電腦教室</b><span>第一次見面，大概就在這裡。</span></div>
+    <div class="step"><b>1800+ 天之後</b><span>一起長大，一起升上國中。</span></div>
+    <div class="step"><b>今天</b><span>12 月 15 日，你的生日。</span></div>
+  </div>
+</div></section>
+
+<section id="moments"><div class="wrap">
+  <h2>Moments.</h2>
+  <p class="lead">一起拍過的畫面。</p>
+  <div class="bento">
+    <figure class="f1"><img src="img/p1.jpg" alt="Moment on the train" loading="lazy"><figcaption>On the train</figcaption></figure>
+    <figure class="f2"><img src="img/p2.jpg" alt="Moment on the bus with a √81 screen" loading="lazy" style="object-position:50% 40%"><figcaption>√81 = ?</figcaption></figure>
+    <figure class="f3"><img src="img/p3.jpg" alt="Close-up photo dated 2025.11.08" loading="lazy"><figcaption>2025.11.08</figcaption></figure>
+    <figure class="f4"><img src="img/p4.jpg" alt="Three friends posing" loading="lazy"><figcaption>Together</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="note"><div class="wrap"><div class="panel msg">
+  <p>認識 1800 多天，從電腦教室到現在。<br>生日快樂，RJ。願每一個新版本，都比上一代更好。</p>
+  <small>— Jerry</small>
+</div></div></section>
+
+<footer>Designed &amp; built by Jerry · Made for RJ.Weng · 12.15</footer>
+<canvas id="cf"></canvas>
+<script>
+const c=document.getElementById('cf'),x=c.getContext('2d');let P=[],run=false;
+function fit(){c.width=innerWidth;c.height=innerHeight}fit();addEventListener('resize',fit);
+const cols=['#0071e3','#2997ff','#f5f5f7','#ffd500','#86868b'];
+function tick(){x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.vy+=.12;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.fillRect(-4,-2,8,4);x.restore()});
+P=P.filter(p=>p.y<c.height+20);if(P.length)requestAnimationFrame(tick);else{run=false;x.clearRect(0,0,c.width,c.height)}}
+document.getElementById('go').onclick=()=>{if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+for(let i=0;i<160;i++)P.push({x:c.width/2,y:c.height*.45,vx:(Math.random()-.5)*14,vy:-Math.random()*13-3,r:0,vr:(Math.random()-.5)*.3,c:cols[i%5]});
+if(!run){run=true;tick()}};
+</script>
+</body>
+</html>
